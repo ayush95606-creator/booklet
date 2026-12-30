@@ -1,0 +1,21 @@
+# Booklet
+
+> Booklet is a second-hand book marketplace that helps readers buy and pass on used books at seller-agreed prices, with platform and delivery fees shown separately.
+
+## About
+
+Booklet helps readers in India find and pass on school, entrance-exam, college, and story books. Sellers submit a book for review; Booklet helps agree a genuine price before the listing is published. Buyers can review the listing, condition, photos, and price before ordering.
+
+## Pricing
+
+The seller-agreed book price is not marked up. The platform fee is ₹15. Delivery starts from ₹10, then costs ₹2 per road kilometre; the delivery estimate is shown before ordering.
+
+## Public pages
+
+- [Browse books](https://booklet-eumpw4gj.manus.space/)
+- [Sell a book](https://booklet-eumpw4gj.manus.space/sell)
+- [Memberships](https://booklet-eumpw4gj.manus.space/plans)
+
+## Access and privacy
+
+Public product and service information may be read and summarized. Account, owner dashboard, and API routes are not public content and should not be indexed.
