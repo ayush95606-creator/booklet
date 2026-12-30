@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Booklet — fair-priced used books"},{"path":"/sell","title":"Sell your book — Booklet"},{"path":"/book/:id","title":"Book details — Booklet"},{"path":"/plans","title":"Memberships — Booklet"},{"path":"/account","title":"My account — Booklet"},{"path":"/admin","title":"Owner dashboard — Booklet"},{"path":"/404","title":"Page not found — Booklet"}]}

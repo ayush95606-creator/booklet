@@ -1,0 +1,32 @@
+packages:
+  - .
+patchedDependencies:
+  wouter@3.7.1: patches/wouter@3.7.1.patch
+overrides:
+  tailwindcss>nanoid: 3.3.7
+  '@aws-sdk/xml-builder>fast-xml-parser': 5.12.0
+  express>body-parser: 1.20.9
+  express>path-to-regexp: 0.1.13
+  express>proxy-addr: 2.0.8
+  dompurify: 3.4.17
+  lodash: 4.18.0
+  lodash-es: 4.18.0
+  mdast-util-to-hast: 13.2.1
+  mermaid: 11.16.1
+  qs: 6.16.1
+  uuid: 11.1.1
+  '@smithy/config-resolver': 4.4.0
+  katex: 0.18.2
+  tar: 7.5.23
+  rollup: 4.68.7
+  postcss: 8.5.33
+  browserslist: 4.29.6
+  picomatch: 4.0.7
+  postcss-selector-parser: 6.1.5
+  source-map-js: 1.2.3
+  baseline-browser-mapping: 2.11.38
+  '@babel/core': 7.29.6
+  '@esbuild-kit/core-utils>esbuild': 0.25.10
+onlyBuiltDependencies:
+  - '@tailwindcss/oxide'
+  - esbuild

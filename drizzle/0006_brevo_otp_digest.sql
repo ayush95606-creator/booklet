@@ -1,0 +1,1 @@
+ALTER TABLE `customer_otp_challenges` ADD `codeHash` varchar(64);
