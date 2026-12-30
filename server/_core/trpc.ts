@@ -42,7 +42,7 @@ const requireCustomer = t.middleware(async opts => {
   const { ctx, next } = opts;
 
   if (!ctx.customer) {
-    throw new TRPCError({ code: "UNAUTHORIZED", message: "Sign in with your verified mobile number to continue." });
+    throw new TRPCError({ code: "UNAUTHORIZED", message: "Sign in with your verified mobile number or email address to continue." });
   }
 
   return next({
